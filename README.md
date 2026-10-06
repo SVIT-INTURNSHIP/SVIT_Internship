@@ -1,1 +1,0 @@
-# SVIT_Internship
